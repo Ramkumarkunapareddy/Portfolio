@@ -1,1 +1,58 @@
-/* You can add global styles to this file, and also import other style files */
+/* ===== Global theme ===== */
+:root {
+  --sidebar-w: 290px;
+  --navy-900: #0b1324;
+  --navy-800: #111c33;
+  --navy-700: #1b2a4a;
+  --accent: #14b8a6;
+  --accent-600: #0d9488;
+  --accent-50: #e6f7f5;
+  --ink: #0f172a;
+  --body: #334155;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --radius: 14px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 10px 30px -12px rgba(15, 23, 42, 0.18);
+  --font: 'Inter', 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--body);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font);
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+
+input, textarea, button, label {
+  font-family: var(--font);
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+.toast {
+  font-family: var(--font) !important;
+}

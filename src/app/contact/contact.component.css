@@ -1,21 +1,39 @@
 .main-wrapper {
-  margin-left: 19vw;
-  background: #fff;
-  color: #4F4F4F;
+  margin-left: var(--sidebar-w);
+  padding: 40px clamp(20px, 4vw, 64px) 24px;
+  color: var(--body);
+}
+
+@media (max-width: 900px) {
+  .main-wrapper {
+    margin-left: 0;
+    padding: 24px 14px;
+  }
+  .contact-header, .contact-info {
+    width: 100% !important;
+  }
+  .col-md-6 {
+    width: 100% !important;
+    margin: 0 0 12px !important;
+  }
 }
 
 ::ng-deep .toast {
 font-size: 16px !important;
-font-family: 'Times New Roman', serif; /* Set Times New Roman */
+font-family: var(--font);
 }
 
 
-.header-section {
+.header-section, .contact-info-section {
   display: flex;
   justify-content: center;
-  background-color: #fafafa;
   align-items: center;
-  padding: 4vh 0vw;
+  padding: 36px 24px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 24px;
 }
 
 .contact-header {
@@ -24,7 +42,7 @@ font-family: 'Times New Roman', serif; /* Set Times New Roman */
 
 .contact-h1{
   justify-items   : center;
-  color: black;
+  color: var(--ink);
   text-align: center;
 }
 
@@ -35,7 +53,7 @@ font-family: 'Times New Roman', serif; /* Set Times New Roman */
 
 /* Hover effect */
 .icon-link:hover {
-color: #15704c !important; /* Change text and icon color (e.g., blue) */
+color: var(--accent-600) !important; /* Change text and icon color (e.g., blue) */
 }
 
 .contact-q1 {
@@ -57,7 +75,7 @@ color: #15704c !important; /* Change text and icon color (e.g., blue) */
   margin-right: 8px;
   display: inline-block;
   /* fill: #54B689; */
-  color: #54B689; 
+  color: var(--accent-600); 
 }
 
 .contact-info-section{
@@ -87,9 +105,10 @@ color: #15704c !important; /* Change text and icon color (e.g., blue) */
 
 .custom-input {
   width: 100%;          /* Makes the input fill the parent div */
-  height: 32px;         /* Adjust height as needed */
-  border-radius: 8px;   /* Adds rounded corners */
-  border: 1px solid #ccc; /* Adds a border with light gray color */
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: #f8fafc; /* Adds a border with light gray color */
   padding: 10px;        /* Adds inner padding for better text visibility */
   font-size: 16px;      /* Adjusts font size for better readability */
   box-sizing: border-box; /* Ensures padding doesn't affect width */
@@ -97,8 +116,8 @@ color: #15704c !important; /* Change text and icon color (e.g., blue) */
 
 .custom-input:focus {
   outline: none;        /* Removes default outline on focus */
-  border-color: #007bff; /* Highlights border when focused */
-  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Adds subtle shadow on focus */
+  border-color: var(--accent); /* Highlights border when focused */
+  box-shadow: 0 0 0 4px rgba(20, 184, 166, 0.15); /* Adds subtle shadow on focus */
 }
 
 .custom-title {
@@ -116,16 +135,17 @@ color: #15704c !important; /* Change text and icon color (e.g., blue) */
 }
 
 .custom-input::placeholder {
-  font-family: 'Times New Roman', serif; /* Set Times New Roman */
+  font-family: var(--font);
   font-size: 16px;                       /* Adjust font size */
   color: #888;                           /* Set placeholder color */
   font-style: normal;                    /* Optional: Italic, normal, etc. */
 }
 
 .hire-me-btn {
-  border-radius: 5px;
+  border-radius: 10px;
   border: 0px !important;
-  background-color: #54B689;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-600) 100%);
+  cursor: pointer;
   padding: 12px;
   font-size: 16px;
   color: white;
@@ -133,6 +153,6 @@ color: #15704c !important; /* Change text and icon color (e.g., blue) */
 }
 
 .hire-me-btn:hover {
-  background-color: #297451;
+  filter: brightness(0.95);
 }
 
